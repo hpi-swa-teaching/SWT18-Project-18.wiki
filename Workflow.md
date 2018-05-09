@@ -7,6 +7,7 @@ This commit will... "Add a menu bar. Issue #22"
 * start capitalized
 * period at the end
 * add reference to issue
+* keep it short - about 50 characters or less
 
 ## Branch naming
 
