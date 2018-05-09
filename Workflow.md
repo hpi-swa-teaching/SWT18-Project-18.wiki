@@ -1,4 +1,4 @@
-## Commit
+## Commits
 
 ### Commitmessage
 
@@ -10,7 +10,7 @@ This commit will... "Add a menu bar. Issue #22"
 
 ## Branch naming
 
-lh/extendable-menu(#2)
+"lh/extendable-menu(#2)"
 
 * initials
 * short discription
