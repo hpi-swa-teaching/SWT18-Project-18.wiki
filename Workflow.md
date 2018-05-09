@@ -27,4 +27,4 @@ can be merged into master.
 ## Testing
 
 Use TDD. New code requires new tests. Only merge into master 
-if all test are green.
+if all tests are green.
