@@ -19,10 +19,11 @@ This commit will... "Add a menu bar. Issue #22"
 
 ## Reviews
 
-A branch needs to be reviewed by at least one 
+A branch/pull request needs to be reviewed by at least one 
 person that has not been working on it befor it 
 can be merged into master.
 
 ## Testing
 
-Use TDD. New code requires new tests.
+Use TDD. New code requires new tests. Only merge into master 
+if all test are green.
