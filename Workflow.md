@@ -21,7 +21,7 @@ This commit will... "Add a menu bar. Issue #22"
 ## Reviews
 
 A branch/pull request needs to be reviewed by at least one 
-person that has not been working on it befor it 
+person that has not been working on it before it 
 can be merged into master.
 
 ## Testing
